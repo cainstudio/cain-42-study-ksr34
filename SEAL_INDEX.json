@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr34-open-ended-rsi-2026-12-03": {
+   "seal_label": "OMEGA-000001681",
+   "seal_number": 1681,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "65818a3306b659a348d0a197746077d5fe70f841e082676e88c55ea1033bbd55",
+   "verifier": "verify_ksr34_offline.py: exit 0 \u00b7 KSR-34 offline verification: 169/169 checks passed",
+   "ip_flagged": 0,
+   "decision_id": "fd_0e9cf497478d426eb6276b4d",
+   "sealed_at": "2026-12-03T17:26:34Z",
+   "bundle": "https://clawx.click/evidence/ksr34-open-ended-rsi-2026-12-03/"
+  }
+ }
+}

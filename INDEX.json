@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr34-open-ended-rsi-2026-12-03",
+  "seal": "OMEGA-000001681",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-03T17:26:34Z",
+  "sealed_merkle_root": "65818a3306b659a348d0a197746077d5fe70f841e082676e88c55ea1033bbd55",
+  "root_matches": true,
+  "study_verdict": "CONFIRMED"
+ }
+]
